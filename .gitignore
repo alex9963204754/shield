@@ -1,0 +1,72 @@
+# =====================================
+# Drupal 10 Project .gitignore
+# =====================================
+
+# Composer dependencies
+/vendor/
+
+# Drupal core and contributed projects
+/web/core/
+/web/modules/contrib/
+/web/themes/contrib/
+/web/profiles/contrib/
+
+# Files and private directories
+/web/sites/*/files/
+/web/sites/*/private/
+
+# Local settings and environment-specific files
+/web/sites/*/settings.local.php
+/web/sites/*/services.local.yml
+/web/sites/*/development.services.yml
+/web/sites/*/example.settings.local.php
+/web/sites/*/example.sites.php
+
+# Temporary and cache files
+/tmp/
+cache/
+*.tmp
+*.cache
+
+# Backup, logs, and error files
+*.log
+*.sql
+*.sql.gz
+*.bak
+*.orig
+*.swp
+*~
+.DS_Store
+Thumbs.db
+
+# IDE and system files
+.idea/
+.vscode/
+*.sublime-project
+*.sublime-workspace
+
+# Node / Front-end build artifacts (if you use themes with npm)
+node_modules/
+npm-debug.log
+yarn-debug.log
+yarn-error.log
+package-lock.json
+pnpm-lock.yaml
+
+# Built theme assets (optional: ignore if built assets are committed)
+web/themes/custom/**/dist/
+web/themes/custom/**/build/
+
+# PHPUnit and testing artifacts
+.phpunit.result.cache
+phpunit.xml
+phpunit.xml.dist
+
+# Environment files
+.env
+.env.local
+.env.*.local
+
+# =====================================
+# End of .gitignore
+# =====================================

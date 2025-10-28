@@ -1,0 +1,72 @@
+# ===============================
+# Drupal 10 Composer-based .gitignore
+# ===============================
+
+# Ignore OS files
+.DS_Store
+Thumbs.db
+ehthumbs.db
+Icon?
+
+# Ignore IDE/editor configs
+.idea/
+.vscode/
+*.sublime-workspace
+*.sublime-project
+
+# Ignore Composer dependencies
+/vendor/
+
+# Ignore Node.js dependencies
+/node_modules/
+
+# Ignore environment and secret config
+.env
+.env.local
+.env.*.local
+
+# Ignore system files and logs
+*.log
+*.sql
+*.sqlite
+*.tar.gz
+*.zip
+*.bak
+*.tmp
+
+# Ignore Drupal private and temporary files
+/web/sites/*/files
+/web/sites/*/private
+/web/sites/*/settings*.php
+
+# Ignore configuration exports (if outside web root)
+# Uncomment if your config sync is in /config/sync
+#/config/sync
+
+# Ignore backups and cache
+/web/sites/default/files/php
+/web/sites/default/files/styles
+/web/sites/default/files/js
+/web/sites/default/files/css
+/web/sites/default/files/tmp
+/web/sites/default/files/translations
+
+# Ignore testing folders
+/tests/
+test/
+testing/
+
+# Ignore npm/yarn lock files (optional)
+yarn.lock
+package-lock.json
+
+# Ignore misc files
+*.swp
+*.bak
+*.tmp
+*.orig
+*.old
+
+# ===============================
+# END OF FILE
+# ===============================
